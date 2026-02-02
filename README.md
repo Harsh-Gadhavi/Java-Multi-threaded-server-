@@ -27,4 +27,4 @@ A custom-built HTTP web server implemented in Java, exploring the core concepts 
 This project includes a comparative analysis of:
 * **Throughput:** Requests per second handled by each implementation.
 * **Latency:** Response time under varying loads.
-* **Resource Utilization:** CPU and Memory impact of creating unlimited threads vs. using a ThreadPool.
+* **Resource Utilization:** CPU and Memory impact of creating unlimited threads vs. using a ThreadPool.git add README.md
